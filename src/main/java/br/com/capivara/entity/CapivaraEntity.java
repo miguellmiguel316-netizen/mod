@@ -8,6 +8,7 @@ import net.minecraft.world.entity.ai.goal.LookAtPlayerGoal;
 import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
 import net.minecraft.world.entity.ai.goal.WaterAvoidingRandomStrollGoal;
 import net.minecraft.world.entity.ai.goal.FloatGoal;
+import net.minecraft.world.entity.AgeableMob;
 import net.minecraft.world.entity.animal.Animal;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -51,7 +52,7 @@ public class CapivaraEntity extends Animal implements GeoEntity {
     }
 
     @Override
-    public CapivaraEntity getBreedOffspring(ServerLevel level, Animal mate) {
+    public CapivaraEntity getBreedOffspring(ServerLevel level, AgeableMob mate) {
         return CapivaraEntities.CAPIVARA.get().create(level);
     }
 
