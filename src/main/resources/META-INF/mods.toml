@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="capivara_praia"
+version="${version}"
+displayName="Capivara da Praia"
+authors="Capivara da Praia"
+description='''Adiciona uma capivara tranquila e passiva às praias, com animações GeckoLib.'''
+
+[[dependencies.capivara_praia]]
+modId="forge"
+mandatory=true
+versionRange="[47.2.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.capivara_praia]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.capivara_praia]]
+modId="geckolib"
+mandatory=true
+versionRange="[4.4.9,)"
+ordering="AFTER"
+side="BOTH"
